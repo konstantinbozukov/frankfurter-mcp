@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.konstantinbozukov/frankfurter-mcp",
+  "title": "Frankfurter exchange rates",
+  "description": "Reference FX rates and conversions via Frankfurter (read-only, no API key).",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/konstantinbozukov/frankfurter-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://YOUR_WORKER_SUBDOMAIN.workers.dev/mcp"
+    }
+  ]
+}

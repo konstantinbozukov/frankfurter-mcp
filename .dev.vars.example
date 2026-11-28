@@ -1,0 +1,2 @@
+# Optional overrides for local `wrangler dev` (do not commit real values).
+# RATE_LIMIT_PER_MINUTE=60
