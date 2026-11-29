@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "frankfurter-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "RATE_LIMIT_PER_MINUTE": "60"
+  }
+  // Deploy to your own Cloudflare account: set account_id and routes locally.
+  // This repository ships config only — no account id or routes are committed.
+}
