@@ -17,13 +17,15 @@ This MCP server reads **reference exchange rates** from the public [Frankfurter]
 
 ## Quickstart
 
-Remote URL (placeholder until you deploy):
+Live demo (read-only) is at:
+
+`https://frankfurter-mcp.edge-report.workers.dev/mcp`
 
 ```json
 {
   "mcpServers": {
     "frankfurter": {
-      "url": "https://YOUR_SUBDOMAIN.workers.dev/mcp"
+      "url": "https://frankfurter-mcp.edge-report.workers.dev/mcp"
     }
   }
 }
